@@ -534,3 +534,16 @@ Append-only. Nunca reescrever uma entrada existente — só acrescentar. Toda en
 - **O que falta saber:** nada sobre preço do parceiro.
 - **Pendência:** nenhuma.
 - **Resultado:** Peças atualizadas.
+
+---
+
+- **Data:** 2026-11-30
+- **Área:** inteligencia-mercado
+- **Decisão:** Amaré (sorvete de coco viralizado) abre a primeira loja física na Barra, Salvador
+- **Situação:** Matéria do Alô Alô Bahia de 19/11/2026 informa que a Amaré, marca de sorvete servido no coco, que até então vendia só nos fins de semana em carrinho, inaugura a loja na Rua Afonso Celso, 45 (Barra) na sexta 20/11, a partir das 14h, abrindo também às quintas no início. Sabores novos previstos para janeiro, quando a marca também pretende entrar no iFood. O ponto é o antigo espaço do Il Sordo, que fechou a unidade da Barra em 25/06/2026. Fonte lida só pelo resumo da busca (o site não abriu nesta sessão); a abertura de fato em 20/11 não foi confirmada por segunda fonte.
+- **Oportunidade e por quê:** É sobremesa de verão com apelo de redes sociais abrindo no bairro de maior fluxo turístico da cidade, justo na entrada da alta temporada, e vai estar no iFood em janeiro, o canal onde o Beco vende por R$ 25,90–29,90. O que o Beco pode fazer: tratar a Amaré como referência de como um produto de Salvador vira desejo antes de virar loja (carrinho de fim de semana → fila → ponto fixo), e usar isso na conversa de ponto parceiro e de eventos de verão; e fazer a comparação de preço e ticket quando ela entrar no iFood, para saber contra quem o Special e o Boost disputam a mesma busca de "sobremesa".
+- **Prioridade:** media.
+- **Próximos passos:** ver o perfil e o cardápio da Amaré (preço, tamanho, fluxo no ponto) e registrar aqui os números reais (até 07/12); checar a Amaré no iFood quando entrar, previsto para janeiro (jan/2027).
+- **O que falta saber:** preço e porção da Amaré; se a loja abriu mesmo em 20/11 e como está o movimento; se o sorvete é zero lactose ou sem açúcar adicionado (a fonte não diz, e não se assume).
+- **Pendência:** nenhuma.
+- **Resultado:** (ainda sem resultado)
