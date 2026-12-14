@@ -20,6 +20,7 @@ Lista viva — atualizada toda vez que uma pendência nasce ou se resolve (ver `
 
 ## Esta semana
 
+- **inteligencia-mercado** — Bacio di Latte lançou o crema positano (releitura da torta al limone, matéria de 05/12): decidir se a Torta de Limão entra no conteúdo de verão, momento primeiro, atributo depois (achado de 14/12; ver `hub/log/2026-12-decisoes.md`).
 - **marketing** — **conteúdo institucional urgente** (pedido 09/11, Gabriel quer "correr"): saudabilidade, qualidade do gelato, diferença gelato × sorvete, como consumir, prós e contras, equilíbrio nutricional — e soltar a tabela nutricional do produto. **Bloqueio real antes de soltar a tabela:** regra dura 7 do hub (`memoria/decisoes.md`) — nenhuma afirmação nutricional vai pra peça comercial antes da ficha técnica fechar — e há discrepância de proteína já registrada em `producao/AGENTS-producao.md` (Café Proteico 1,4% abaixo do prometido, Brigadeiro 13% abaixo). Não dá pra soltar a tabela com a ficha nesse estado sem risco de reclamação/Procon. Avisar Gabriel antes de produzir essa peça.
 - **eventos** — evento na LIVE confirmado, marca de roupa fitness: **sábado, 14/11** (Gabriel confirmou — era lapso, não sexta). Segundo evento na LIVE: 12/12.
 - **eventos** — Siqueira Bem · Summer Edition (28/11): windbanner já em produção no Canva (confirmar quando pronto), decidir cota (gratuita ou Areia R$1.700), escolher sabor (sugestão Boost), publicar post anunciando.
